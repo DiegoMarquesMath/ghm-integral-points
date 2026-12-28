@@ -62,7 +62,18 @@ Each directory has its own description of the calculation, the meaning of its ou
 | §7 | [Saturation](saturation/README.md) | Squareful discriminant factors for $2\leq a\leq10^6$ |
 | §10 | [Ranks](ranks/README.md) | Rank lower bounds and certified descent calculations |
 | §10 | [Examples](examples/README.md) | Additional integral points and their group representations |
-| Appendix B | [Mordell's equation](mordell/README.md) | A second application of Theorem 5.1 |
+| §5 | [Mordell's equation](mordell/README.md) | Comparison with the fixed-curve calculation of Stroeker–Tzanakis |
+| Appendix B | [Hatley–Stack family](hatley-stack/README.md) | Uniform classification in a rank-two subgroup and 199,998 finite specializations |
+
+## A second one-parameter family
+
+Appendix B applies the same estimate to $F_m:y^2=x^3+x-m^6$ with
+$P=(m^2,m)$ and $Q=(m^6,m^9)$. It determines the integral points
+in $\mathbb ZP+\mathbb ZQ$ for every $m\geq2$.
+The analytic comparison excludes additional points for
+$m\geq200\,000$. The [finite verification](hatley-stack/README.md)
+covers the remaining **199,998** parameters using integer arithmetic
+and repeats the small remaining cases with exact rational addition.
 
 ## Reproducing the computations
 
@@ -88,7 +99,7 @@ The computation is reproducible byte for byte. A successful comparison produces 
 sh check.sh
 ```
 
-This requires Python and a C++17 compiler (GCC or Clang with 128-bit integer support). See [rank calculations](ranks/README.md) for the separate PARI/GP descent and number field certifications. Keep assertions enabled in all programs.
+This requires Python and a C++17 compiler (GCC or Clang with 128-bit integer support). See [rank calculations](ranks/README.md) for the separate PARI/GP descent and number field certifications. The new [Hatley–Stack computation](hatley-stack/README.md) has its own instructions and uses C++17 with GMP. Keep assertions enabled in all programs.
 
 The finite verifier and the auxiliary computations have been rerun and their results checked against the supplied records. The arithmetic checks complement the mathematical arguments in the paper. In particular, they do not establish the analytic and geometric lemmas of Appendix A, nor do the point searches determine the entire group of rational points.
 
