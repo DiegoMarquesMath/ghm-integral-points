@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and indicate the version of this supplement used."
+title: "Computational supplement to Product of terms in arithmetic progression and integral points on elliptic curves"
+type: software
+authors:
+  - family-names: Godinho
+    given-names: Hemar
+  - family-names: Hindry
+    given-names: Marc
+  - family-names: Marques
+    given-names: Diego
+repository-code: "https://github.com/DiegoMarquesMath/ghm-integral-points"
